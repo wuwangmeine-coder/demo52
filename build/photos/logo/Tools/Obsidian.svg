@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 37.21 48.01">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#_未命名的渐变_5);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill-rule: evenodd;
+      }
+
+      .cls-5 {
+        fill: #fff;
+      }
+
+      .cls-6 {
+        mask: url(#mask);
+      }
+
+      .cls-2 {
+        fill: url(#_未命名的渐变_8);
+      }
+
+      .cls-7 {
+        fill: url(#_未命名的渐变_3);
+      }
+
+      .cls-3 {
+        fill: url(#_未命名的渐变_6);
+      }
+
+      .cls-8 {
+        fill: url(#_未命名的渐变_4);
+      }
+
+      .cls-9 {
+        fill: url(#_未命名的渐变_10);
+      }
+
+      .cls-10 {
+        fill: #6c31e3;
+      }
+
+      .cls-11 {
+        fill: url(#_未命名的渐变_2);
+      }
+
+      .cls-4 {
+        fill: url(#_未命名的渐变_9);
+      }
+    </style>
+    <mask id="mask" x="-5.38" y="0" width="48" height="48.01" maskUnits="userSpaceOnUse">
+      <g id="mask0_157238_921" data-name="mask0 157238 921">
+        <path class="cls-5" d="M-5.38,0h48v48H-5.38V0Z"/>
+      </g>
+    </mask>
+    <radialGradient id="_未命名的渐变_10" data-name="未命名的渐变 10" cx="-335.5" cy="415.59" fx="-335.5" fy="415.59" r="1" gradientTransform="translate(3998.22 -8552.43) rotate(-104.69) scale(21.81 -14.53) skewX(.08)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".1"/>
+    </radialGradient>
+    <radialGradient id="_未命名的渐变_2" data-name="未命名的渐变 2" cx="-323.91" cy="415.32" fx="-323.91" fy="415.32" r="1" gradientTransform="translate(12448.82 -10033.33) rotate(-82.48) scale(35.84 -26.48)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".1"/>
+    </radialGradient>
+    <radialGradient id="_未命名的渐变_3" data-name="未命名的渐变 3" cx="-324.69" cy="410.31" fx="-324.69" fy="410.31" r="1" gradientTransform="translate(10497.16 -7873.42) rotate(-77.79) scale(30.6 -20.91) skewX(-.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".4"/>
+    </radialGradient>
+    <radialGradient id="_未命名的渐变_4" data-name="未命名的渐变 4" cx="-342.51" cy="426.15" fx="-342.51" fy="426.15" r="1" gradientTransform="translate(4414.44 -9620.72) rotate(-120.5) scale(17.73 -20.39) skewX(-.23)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".3"/>
+    </radialGradient>
+    <radialGradient id="_未命名的渐变_5" data-name="未命名的渐变 5" cx="-292.31" cy="465.11" fx="-292.31" fy="465.11" r="1" gradientTransform="translate(-5846.51 3514.6) rotate(102.24) scale(15.92 -10.74) skewX(-.1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".2"/>
+    </radialGradient>
+    <radialGradient id="_未命名的渐变_6" data-name="未命名的渐变 6" cx="-270.1" cy="426.05" fx="-270.1" fy="426.05" r="1" gradientTransform="translate(-5355.73 9743.5) rotate(45.32) scale(11.73 -24.99) skewX(.28)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".4"/>
+    </radialGradient>
+    <radialGradient id="_未命名的渐变_9" data-name="未命名的渐变 9" cx="-278.07" cy="439.66" fx="-278.07" fy="439.66" r="1" gradientTransform="translate(-11126.71 4239.97) rotate(86.04) scale(12.22 -25.94) skewX(-.39)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".3"/>
+    </radialGradient>
+    <radialGradient id="_未命名的渐变_8" data-name="未命名的渐变 8" cx="-335.79" cy="432.27" fx="-335.79" fy="432.27" r="1" gradientTransform="translate(7050.86 -28483.84) rotate(-152.29) scale(20.97 -65.96) skewX(-.05)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".3"/>
+    </radialGradient>
+  </defs>
+  <g class="cls-6">
+    <g>
+      <path class="cls-10" d="M30.44,44.57c-.29,2.19-2.44,3.9-4.57,3.31-3.04-.83-6.55-2.14-9.71-2.38l-4.85-.38c-.78-.05-1.52-.39-2.06-.96L.91,35.57c-.45-.46-.75-1.04-.86-1.67-.11-.63-.03-1.28.23-1.86,0,0,5.16-11.34,5.35-11.93.19-.59.9-5.74,1.31-8.49.11-.74.47-1.41,1.03-1.9L17.85.82c.33-.29.71-.51,1.12-.65.41-.14.85-.19,1.29-.15.44.04.86.16,1.24.37.38.21.72.49.99.84l8.29,10.54c.46.6.71,1.34.71,2.1,0,2,.17,6.09,1.27,8.74,1.08,2.56,3.05,5.34,4.08,6.7.2.25.31.56.33.88.02.32-.05.64-.21.92-1.34,2.24-2.74,4.45-4.2,6.62-1.41,2.09-2.05,4.68-2.34,6.85h0Z"/>
+      <path class="cls-9" d="M10.15,44.82c3.88-7.88,3.77-13.52,2.12-17.53-1.52-3.71-4.34-6.05-6.56-7.5-.06.22-.12.41-.21.61L.28,32.05c-.26.58-.35,1.23-.24,1.86.11.63.41,1.21.85,1.67l8.35,8.6c.26.27.56.49.9.66h0Z"/>
+      <path class="cls-11" d="M20.7,28.84c1.05.11,2.08.34,3.08.71,3.19,1.19,6.09,3.86,8.48,9.03.17-.29.34-.58.53-.86,1.46-2.17,2.86-4.37,4.2-6.62.16-.28.24-.6.22-.92-.02-.32-.14-.63-.34-.88-1.03-1.37-3-4.14-4.08-6.7-1.11-2.64-1.27-6.75-1.28-8.74,0-.76-.24-1.5-.71-2.1L22.5,1.22c-.05-.05-.09-.11-.14-.16.55,1.63.61,3.39.19,5.06-.4,1.35-.96,2.65-1.65,3.87l-.67,1.33c-1.08,2.06-1.7,4.33-1.82,6.66-.11,2.76.45,6.23,2.3,10.86Z"/>
+      <path class="cls-7" d="M20.7,28.84c-1.85-4.63-2.42-8.1-2.3-10.87.12-2.32.74-4.6,1.82-6.66.22-.45.45-.89.67-1.32.67-1.3,1.31-2.53,1.65-3.88.42-1.67.36-3.43-.19-5.06C21.79.43,21,.05,20.15,0c-.85-.04-1.67.25-2.3.82L7.97,9.72c-.55.5-.91,1.17-1.02,1.9l-1.2,7.97-.05.22c2.23,1.45,5.06,3.79,6.57,7.5.31.75.56,1.53.73,2.32,2.62-.64,5.22-1.03,7.7-.78h0Z"/>
+      <path class="cls-8" d="M25.88,47.89c2.13.58,4.27-1.12,4.57-3.32.24-2.09.86-4.12,1.82-5.99-2.4-5.16-5.3-7.84-8.47-9.03-3.38-1.26-7.05-.84-10.78.07.83,3.79.34,8.75-2.85,15.21.38.17.76.28,1.17.31,0,0,2.29.19,5.02.38,2.72.19,6.79,1.6,9.52,2.36h0Z"/>
+      <path class="cls-1" d="M18.42,17.8c-.12,2.74.22,5.89,2.07,10.51l-.58-.05c-1.66-4.83-2.02-7.31-1.89-10.09.14-2.36.79-4.66,1.91-6.75.23-.46.75-1.32.98-1.76.67-1.28,1.12-1.97,1.5-3.15.53-1.64.42-2.43.36-3.2.43,2.8-1.19,5.25-2.41,7.72-1.12,2.09-1.78,4.39-1.94,6.75h0Z"/>
+      <path class="cls-3" d="M12.82,27.49c.23.51.43.92.56,1.55l-.5.1c-.2-.73-.36-1.26-.64-1.88-1.67-3.94-4.34-5.96-6.53-7.45,2.64,1.42,5.36,3.66,7.1,7.68h0Z"/>
+      <path class="cls-4" d="M13.41,29.52c.92,4.31-.11,9.77-3.15,15.08,2.54-5.27,3.77-10.32,2.75-15l.4-.08Z"/>
+      <path class="cls-2" d="M23.9,29.14c4.98,1.87,6.9,5.96,8.33,9.38-1.78-3.57-4.24-7.53-8.51-9-3.26-1.11-6.01-.98-10.72.09l-.1-.47c4.99-1.13,7.59-1.27,11,0Z"/>
+    </g>
+  </g>
+</svg>

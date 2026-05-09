@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45.9 48">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #6441a5;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M0,8.35L3.13,0h42.77v29.22l-12.52,12.52h-9.39l-6.26,6.26h-6.26v-6.26H0V8.35ZM41.73,4.17H7.3v30.26h9.4v6.26l6.26-6.26h11.47l7.31-7.31V4.17Z"/>
+  <path class="cls-1" d="M22.95,25.04h-4.17v-12.52h4.17v12.52ZM34.43,25.04h-4.17v-12.52h4.17v12.52Z"/>
+</svg>

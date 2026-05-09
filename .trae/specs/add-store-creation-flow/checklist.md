@@ -1,0 +1,6 @@
+- [x] `StoreCreation.vue` component implements a 3-step form (Basic Info, Store Appearance, Verification).
+- [x] Navigation between the three steps works correctly (Next/Back buttons).
+- [x] `MerchantSettings.vue` no longer has an inline store creation modal.
+- [x] "Create my first store" button in `MerchantSettings.vue` navigates to `/merchant/store-creation`.
+- [x] A new route `/merchant/store-creation` is registered and functional.
+- [x] "Store Creating" is added to the left sidebar menu under "Store Settings".

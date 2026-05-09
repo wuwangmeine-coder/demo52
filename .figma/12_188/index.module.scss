@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+
+.successIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: #ebddff;
+  width: 96px;
+  height: 96px;
+
+  .container {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+  }
+}

@@ -1,0 +1,15 @@
+- [x] Review 和 ReviewLike 实体类创建完成，字段和注解正确
+- [x] 建表 SQL 脚本可执行，表结构和索引正确
+- [x] ReviewRepository 和 ReviewLikeRepository 包含所需的查询方法
+- [x] ReviewDto 包含评论详情、用户信息、点赞状态等字段
+- [x] ReviewCreateRequest 包含评分、标题、内容、图片URL列表字段并有校验注解
+- [x] ReviewService 实现发布评论、查询评论列表、点赞/取消点赞、评论统计功能
+- [x] ReviewController 提供 GET /api/reviews/product/{productId}、POST /api/reviews、POST /api/reviews/{reviewId}/like 三个接口
+- [x] WebSecurityConfig 放行 GET /api/reviews/** 公开接口
+- [x] 前端 reviews Vuex store 模块调用真实 API，移除所有 mock 数据
+- [x] ProductDetail.vue 评论区从真实 API 加载评论数据
+- [x] 评论提交功能可用，包含评分、标题、内容输入
+- [x] 评论图片上传功能可用，最多3张，图片可预览和删除
+- [x] 评论点赞功能可用，点赞状态正确切换，点赞数实时更新
+- [x] 未登录用户提交评论时提示先登录
+- [x] 评论表单有必填项校验

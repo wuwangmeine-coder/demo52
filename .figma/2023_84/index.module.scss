@@ -1,0 +1,68 @@
+* {
+  box-sizing: border-box;
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+  width: 1137px;
+  height: 51px;
+
+  .logomark {
+    width: 47px;
+    height: 47px;
+  }
+
+  .fictionalCompanyLogo {
+    width: 217px;
+    height: 51px;
+  }
+
+  .fictionalCompanyLogo2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 110px;
+    padding: 2px 1px 2px 0px;
+    width: 213px;
+    min-width: 213px;
+    height: 51px;
+
+    .logotype {
+      width: 151px;
+      height: 22px;
+    }
+  }
+
+  .fictionalCompanyLogo3 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-left: 110px;
+    padding: 2px 1px 2px 0px;
+    width: 190px;
+    min-width: 190px;
+
+    .logotype2 {
+      margin-top: 12px;
+      width: 130px;
+      height: 29px;
+    }
+  }
+
+  .fictionalCompanyLogo4 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 110px;
+    padding: 2px 1px 2px 0px;
+    width: 188px;
+    min-width: 188px;
+    height: 51px;
+
+    .logotype3 {
+      width: 129px;
+      height: 24px;
+    }
+  }
+}

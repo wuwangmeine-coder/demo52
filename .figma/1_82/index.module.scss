@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+
+.orchidFlower {
+  display: flex;
+  align-items: center;
+  border-radius: 200px;
+  width: 1024px;
+  height: 1024px;
+  overflow: hidden;
+
+  .micIcon1 {
+    width: 1024px;
+    height: 1024px;
+  }
+}

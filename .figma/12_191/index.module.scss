@@ -1,0 +1,36 @@
+* {
+  box-sizing: border-box;
+}
+
+.heading1TypographyMa {
+  display: flex;
+  align-items: flex-start;
+  padding-bottom: 8px;
+  width: 576px;
+  height: 94px;
+
+  .heading1Typography {
+    display: inline-flex;
+    flex-direction: column;
+    flex-grow: 1;
+    align-items: center;
+    margin-top: -1px;
+    padding-right: 41px;
+    padding-left: 41px;
+
+    .text {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      justify-content: center;
+      width: 494px;
+      height: 87px;
+      line-height: 43px;
+      letter-spacing: -0.72px;
+      color: #131b2e;
+      font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 36px;
+      font-weight: 600;
+    }
+  }
+}

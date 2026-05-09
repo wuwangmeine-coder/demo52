@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+}
+
+.fictionalCompanyLogo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-right: 1px;
+  width: 181px;
+  height: 51px;
+
+  .logomark {
+    width: 31px;
+    height: 51px;
+  }
+
+  .logotype {
+    margin-top: 13px;
+    width: 135px;
+    height: 29px;
+  }
+}
